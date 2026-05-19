@@ -1,0 +1,11 @@
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\AssessmentApplication.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\config\CorsConfig.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\controller\AddressController.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\controller\UserController.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\dto\AddressRequest.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\dto\UserUpdateRequest.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\exception\GlobalExceptionHandler.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\exception\NotFoundException.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\model\Address.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\model\User.java
+C:\Users\WINSERVER\Documents\Rodrigo Training Code\AssesmentProgram\backend\src\main\java\com\assessment\service\UserService.java

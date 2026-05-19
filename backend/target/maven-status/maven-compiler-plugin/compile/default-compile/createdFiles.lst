@@ -1,0 +1,11 @@
+com\assessment\dto\AddressRequest.class
+com\assessment\model\User.class
+com\assessment\dto\UserUpdateRequest.class
+com\assessment\exception\NotFoundException.class
+com\assessment\model\Address.class
+com\assessment\service\UserService.class
+com\assessment\controller\UserController.class
+com\assessment\AssessmentApplication.class
+com\assessment\controller\AddressController.class
+com\assessment\config\CorsConfig.class
+com\assessment\exception\GlobalExceptionHandler.class
